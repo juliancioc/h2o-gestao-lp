@@ -22,6 +22,7 @@ const Footer = () => {
       { label: "Ver todas", to: "/ferramentas" },
     ],
     contato: [
+      { label: "Central de ajuda", href: "/ajuda", external: false },
       { label: company.email, href: `mailto:${company.email}`, external: true },
       { label: "WhatsApp", href: company.whatsappLink, external: true },
       { label: "Instagram", href: company.instagram, external: true },
@@ -149,14 +150,23 @@ const Footer = () => {
             <ul className="space-y-3">
               {footerLinks.contato.map((link) => (
                 <li key={link.label}>
-                  <a
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-primary-foreground/70 hover:text-primary-foreground transition-colors break-words"
-                  >
-                    {link.label}
-                  </a>
+                  {link.external ? (
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-primary-foreground/70 hover:text-primary-foreground transition-colors break-words"
+                    >
+                      {link.label}
+                    </a>
+                  ) : (
+                    <Link
+                      to={link.href}
+                      className="text-sm text-primary-foreground/70 hover:text-primary-foreground transition-colors break-words"
+                    >
+                      {link.label}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

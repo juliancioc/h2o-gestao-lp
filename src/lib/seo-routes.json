@@ -23,6 +23,12 @@
     "changefreq": "monthly",
     "priority": "0.8"
   },
+  "/ajuda": {
+    "title": "Central de ajuda | H2O Gestão",
+    "description": "Passo a passo das principais funções do H2O Gestão: vendas, entregas, fiado, vasilhames, caixa e WhatsApp, no computador e no aplicativo.",
+    "changefreq": "weekly",
+    "priority": "0.7"
+  },
   "/privacidade": {
     "title": "Política de privacidade e LGPD | H2O Gestão",
     "description": "Como o H2O Gestão coleta, usa, armazena e protege os dados da sua distribuidora, em conformidade com a LGPD.",

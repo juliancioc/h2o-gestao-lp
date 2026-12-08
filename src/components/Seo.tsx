@@ -11,6 +11,12 @@ interface SeoProps {
   path: string;
   /** Dados estruturados schema.org, se a página tiver. */
   jsonLd?: Record<string, unknown>;
+  /**
+   * Para página gerada a partir de dados (artigo da ajuda), que não tem
+   * entrada no seo-routes.json. O prerender monta os mesmos textos.
+   */
+  title?: string;
+  description?: string;
 }
 
 const SITE_URL = "https://h2ogestao.com.br";
@@ -43,9 +49,9 @@ const upsertMeta = (selector: string, attr: string, key: string, content: string
  * servidor devolveria o index.html em qualquer URL, com o canonical da home, e
  * o Google trataria as outras páginas como cópia dela.
  */
-const Seo = ({ path, jsonLd }: SeoProps) => {
+const Seo = ({ path, jsonLd, title, description }: SeoProps) => {
   useEffect(() => {
-    const route = routes[path];
+    const route = title && description ? { title, description } : routes[path];
     if (!route) {
       console.error(`Seo: rota "${path}" não está em src/lib/seo-routes.json`);
       return;
@@ -100,7 +106,7 @@ const Seo = ({ path, jsonLd }: SeoProps) => {
       if (existing && previousJsonLd !== null) existing.text = previousJsonLd;
       created?.remove();
     };
-  }, [path, jsonLd]);
+  }, [path, jsonLd, title, description]);
 
   return null;
 };
