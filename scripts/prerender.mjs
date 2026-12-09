@@ -22,6 +22,7 @@
  *   src/lib/seo-routes.json      title, description, noindex e sitemap
  *   src/lib/tools.json           ItemList de /ferramentas
  *   src/lib/faq-custo-do-galao.json  FAQPage da calculadora
+ *   src/lib/ajuda.json           artigos da central de ajuda (/ajuda/<slug>)
  *   dist-ssr/entry-server.js     render(path) com a árvore do site
  */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
@@ -34,9 +35,29 @@ const SITE_URL = "https://h2ogestao.com.br";
 
 const readJson = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
 
-const routes = readJson("src/lib/seo-routes.json");
+const fixedRoutes = readJson("src/lib/seo-routes.json");
 const tools = readJson("src/lib/tools.json");
 const faqCustoDoGalao = readJson("src/lib/faq-custo-do-galao.json");
+const ajuda = readJson("src/lib/ajuda.json");
+
+/**
+ * Artigos da ajuda viram rotas aqui, a partir do JSON, em vez de uma entrada
+ * por artigo no seo-routes.json. O título segue `helpArticleTitle` de
+ * src/lib/ajuda.ts, que é o que o componente Seo põe na aba.
+ */
+const helpRoutes = Object.fromEntries(
+  ajuda.articles.map((article) => [
+    `/ajuda/${article.slug}`,
+    {
+      title: `${article.title} | Ajuda H2O Gestão`,
+      description: article.description,
+      changefreq: "monthly",
+      priority: "0.6",
+    },
+  ]),
+);
+
+const routes = { ...fixedRoutes, ...helpRoutes };
 
 // pathToFileURL porque no Windows o import de caminho absoluto ("C:\...")
 // não é uma URL válida para o ESM.
@@ -61,16 +82,18 @@ const checkRoutes = () => {
   const app = readFileSync(join(root, "src/App.tsx"), "utf8");
   const declared = [...app.matchAll(/<Route\s+path="([^"]+)"/g)]
     .map((match) => match[1])
-    .filter((path) => path !== "*");
+    // Rota com parâmetro (/ajuda/:slug) é coberta pelas entradas que saem dos
+    // dados; quem confere que cada artigo renderiza é o bodyFor.
+    .filter((path) => path !== "*" && !path.includes(":"));
 
-  const missing = declared.filter((path) => !routes[path]);
+  const missing = declared.filter((path) => !fixedRoutes[path]);
   if (missing.length > 0) {
     throw new Error(
       `prerender: rota sem entrada em src/lib/seo-routes.json: ${missing.join(", ")}`,
     );
   }
 
-  const extra = Object.keys(routes).filter((path) => !declared.includes(path));
+  const extra = Object.keys(fixedRoutes).filter((path) => !declared.includes(path));
   if (extra.length > 0) {
     throw new Error(
       `prerender: entrada em seo-routes.json sem rota no App.tsx: ${extra.join(", ")}`,
@@ -121,6 +144,19 @@ const jsonLdFor = (path) => {
         "@type": "Question",
         name: faq.question,
         acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    };
+  }
+
+  const article = ajuda.articles.find((item) => `/ajuda/${item.slug}` === path);
+  if (article && article.faq.length > 0) {
+    return {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: article.faq.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer.replace(/\*\*/g, "") },
       })),
     };
   }

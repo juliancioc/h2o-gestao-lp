@@ -26,7 +26,9 @@ export function capturePartnerRef() {
   if (typeof window === "undefined") return;
 
   const params = new URLSearchParams(window.location.search);
-  const code = normalize(params.get("ref") ?? params.get("cupom"));
+  // `get` devolve "" para `?ref=` vazio: normalizar cada um antes de cair no
+  // outro, senão um ref vazio ou inválido escondia o cupom.
+  const code = normalize(params.get("ref")) ?? normalize(params.get("cupom"));
 
   if (!code) return;
 

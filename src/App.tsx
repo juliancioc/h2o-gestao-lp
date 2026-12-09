@@ -14,6 +14,8 @@ import ProgramaParceiros from "./pages/ProgramaParceiros";
 import FerramentasIndex from "./pages/ferramentas/Index";
 import CustoDoGalao from "./pages/ferramentas/CustoDoGalao";
 import AbrirDistribuidora from "./pages/ferramentas/AbrirDistribuidora";
+import AjudaIndex from "./pages/ajuda/Index";
+import AjudaArtigo from "./pages/ajuda/Artigo";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -52,6 +54,9 @@ export const AppRoutes = () => (
         path="/ferramentas/abrir-distribuidora"
         element={<AbrirDistribuidora />}
       />
+      <Route path="/ajuda" element={<AjudaIndex />} />
+      {/* Um artigo por entrada de src/lib/ajuda.json; o prerender gera cada um */}
+      <Route path="/ajuda/:slug" element={<AjudaArtigo />} />
       {/* Página não listada: acesso só por link direto (noindex) */}
       <Route
         path="/programa-parceiros-h2o-2026"
