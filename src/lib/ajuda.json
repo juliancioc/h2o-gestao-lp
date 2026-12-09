@@ -11,6 +11,11 @@
       "description": "Registrar venda no computador e no app, receber e controlar quem deve."
     },
     {
+      "slug": "clientes",
+      "title": "Clientes e fidelidade",
+      "description": "Cadastro, histórico de compras e o cartão fidelidade."
+    },
+    {
       "slug": "entregas",
       "title": "Entregas",
       "description": "Despachar, acompanhar a rota e o dia do entregador no app."
@@ -19,6 +24,11 @@
       "slug": "vasilhames",
       "title": "Vasilhames",
       "description": "Troca de galão, ano de validade, pendências e estoque de vazios."
+    },
+    {
+      "slug": "estoque",
+      "title": "Compras e estoque",
+      "description": "Compras do fornecedor, entrada no estoque e custo dos produtos."
     },
     {
       "slug": "financeiro",
@@ -47,6 +57,10 @@
         "Se o produto vai num galão ou botijão retornável, escolha o **Vasilhame correspondente**. Assim, na venda, o sistema pergunta quantos vazios voltaram e dá entrada deles no estoque.",
         "Se quiser, defina o **Estoque mínimo** para ser avisado quando o produto estiver acabando. Depois é só salvar."
       ],
+      "images": {
+        "1": "/ajuda/cadastrar-produtos/1.jpg",
+        "4": "/ajuda/cadastrar-produtos/4.jpg"
+      },
       "faq": [
         {
           "question": "Qual a diferença entre preço de compra e custo unitário?",
@@ -65,7 +79,10 @@
           "answer": "Dá. Preencha o **Código do produto** no cadastro e use esse código para buscar o produto na hora da venda."
         }
       ],
-      "related": ["registrar-venda", "vasilhames"]
+      "related": [
+        "registrar-venda",
+        "vasilhames"
+      ]
     },
     {
       "slug": "usuarios-e-permissoes",
@@ -78,10 +95,14 @@
         "Abra **Usuários** e clique em **Novo usuário**.",
         "Preencha **Nome**, **Telefone** e uma **Senha**. A pessoa entra no sistema e no app com esse telefone e essa senha.",
         "Escolha a **Permissão**: Administrador, Membro ou Entregador. A diferença entre os três está logo abaixo.",
-        "Para entregador, marque em **O que o entregador pode fazer** o que mais ele pode acessar além das entregas (vendas, clientes, produtos). Decida também se ele pode **Receber pagamento na entrega** e **Ver telefone do cliente**.",
+        "Para entregador, marque o que mais ele pode fazer além das entregas: **Registrar vendas**, **Registrar produtos** ou **Registrar clientes**. Decida também se ele pode **Receber pagamento na entrega** e **Ver telefone do cliente**.",
         "Atendente que às vezes também sai para entregar: ligue **Também faz entregas**. Ele aparece na lista de entregadores e as entregas que concluir ficam no nome dele.",
         "Salve e passe o login para a pessoa."
       ],
+      "images": {
+        "1": "/ajuda/usuarios-e-permissoes/1.jpg",
+        "4": "/ajuda/usuarios-e-permissoes/4.jpg"
+      },
       "notes": {
         "title": "Os três perfis",
         "items": [
@@ -101,14 +122,17 @@
         },
         {
           "question": "O entregador não vê o botão de nova venda no app.",
-          "answer": "Vendas precisa ser liberado para ele. Edite o usuário e marque vendas em **O que o entregador pode fazer**. Ele passa a ver só as vendas que lançou ou que têm entrega no nome dele."
+          "answer": "Vendas precisa ser liberado para ele. Edite o usuário e marque **Registrar vendas**. Ele passa a ver só as vendas que lançou ou que têm entrega no nome dele."
         },
         {
           "question": "Como confiro o que cada pessoa pode fazer?",
           "answer": "Na lista de usuários, abra o resumo de permissões da pessoa. Ele mostra, item por item, o que ela pode e o que não pode fazer."
         }
       ],
-      "related": ["app-do-entregador", "entregas-do-dia"]
+      "related": [
+        "app-do-entregador",
+        "entregas-do-dia"
+      ]
     },
     {
       "slug": "registrar-venda",
@@ -126,6 +150,10 @@
         "Vai entregar? Ligue **Para entregar**, escolha o bairro e o **Entregador**, ou deixe **Atribuir depois**. A venda aparece em Entregas de hoje.",
         "Confira o **Total** e salve."
       ],
+      "images": {
+        "3": "/ajuda/registrar-venda/3.jpg",
+        "6": "/ajuda/registrar-venda/6.jpg"
+      },
       "faq": [
         {
           "question": "Qual a diferença entre Nova venda e Frente de caixa?",
@@ -144,7 +172,11 @@
           "answer": "Deixe o status como **Pendente** ou escolha **Fiado** na forma de pagamento. O valor fica em aberto no nome dele. Veja o artigo sobre fiado."
         }
       ],
-      "related": ["fiado", "venda-pelo-app", "entregas-do-dia"]
+      "related": [
+        "fiado",
+        "venda-pelo-app",
+        "entregas-do-dia"
+      ]
     },
     {
       "slug": "venda-pelo-app",
@@ -157,10 +189,14 @@
         "Toque em **Nova venda**.",
         "Escolha o **Cliente**. Se ele não tem cadastro, preencha nome e endereço ali mesmo.",
         "Toque em **Adicionar produto** e ajuste as quantidades. Se teve troca de galão, informe os **Vazios que voltaram**.",
-        "Em **Entrega**, escolha como foi: **Cliente levou** (balcão), **Entreguei agora** ou **Para entregar**. Se for entregar, escolha **Quem leva** e o **Bairro**.",
-        "Em **Pagamento**, marque a forma. Se for em dinheiro e precisar de troco, preencha **Troco para quanto?**.",
+        "Em **Entrega**, escolha como foi: **Cliente levou** (balcão), **Entreguei agora** ou **Para entregar**. Se for entregar, escolha **Quem leva** ou deixe **Definir depois**. Se a distribuidora cobra taxa por bairro, escolha também o **Bairro**.",
+        "Em **Pagamento**, marque a forma. Se for em dinheiro e precisar de troco, preencha **Troco para quanto?**. Vai pagar depois? Marque **A receber**.",
         "Toque em **Registrar venda**."
       ],
+      "images": {
+        "3": "/ajuda/venda-pelo-app/3.jpg",
+        "4": "/ajuda/venda-pelo-app/4.jpg"
+      },
       "faq": [
         {
           "question": "Venda de balcão entra na comissão do entregador?",
@@ -168,14 +204,17 @@
         },
         {
           "question": "O entregador não vê o botão Nova venda.",
-          "answer": "O administrador precisa liberar vendas no usuário dele, na web, em **Usuários**."
+          "answer": "O administrador precisa marcar **Registrar vendas** no usuário dele, na web, em **Usuários**."
         },
         {
           "question": "Dá para ver as vendas do dia pelo app?",
           "answer": "Dá. A aba **Vendas** lista as vendas, e a aba **Resumo** mostra o total do dia, o caixa e o que está pendente."
         }
       ],
-      "related": ["registrar-venda", "app-do-entregador"]
+      "related": [
+        "registrar-venda",
+        "app-do-entregador"
+      ]
     },
     {
       "slug": "fiado",
@@ -192,6 +231,9 @@
         "Cliente pagando várias vendas de uma vez? Na ficha dele, marque os pedidos em aberto e clique em **Registrar pagamento**. O valor é distribuído entre eles.",
         "O que for recebido em dinheiro entra no caixa do dia."
       ],
+      "images": {
+        "5": "/ajuda/fiado/5.jpg"
+      },
       "faq": [
         {
           "question": "Registrei um recebimento errado.",
@@ -206,7 +248,10 @@
           "answer": "No dia em que o dinheiro foi recebido, que é a **Data do recebimento**. A data da venda não muda."
         }
       ],
-      "related": ["registrar-venda", "abrir-e-fechar-caixa"]
+      "related": [
+        "registrar-venda",
+        "abrir-e-fechar-caixa"
+      ]
     },
     {
       "slug": "entregas-do-dia",
@@ -223,6 +268,10 @@
         "Não deu para entregar? Marque **Não entregue** com o motivo (cliente ausente, cliente recusou, endereço errado) ou **Reagendar** para outro dia.",
         "Precisa do papel? Use o ícone de impressora para **Imprimir pedido**."
       ],
+      "images": {
+        "1": "/ajuda/entregas-do-dia/1.jpg",
+        "2": "/ajuda/entregas-do-dia/2.jpg"
+      },
       "faq": [
         {
           "question": "Ficou entrega de ontem sem fazer. Ela some?",
@@ -237,7 +286,10 @@
           "answer": "Em **Entregas > Entregadores**, escolhendo o período. É lá também que se define a comissão (só administrador)."
         }
       ],
-      "related": ["app-do-entregador", "registrar-venda"]
+      "related": [
+        "app-do-entregador",
+        "registrar-venda"
+      ]
     },
     {
       "slug": "app-do-entregador",
@@ -251,11 +303,18 @@
         "Na aba **Hoje** aparecem as **Entregas de hoje** no seu nome. Toque em **Organizar rota** para definir a ordem.",
         "Abra a entrega: ali estão os itens, o pagamento, o troco e os atalhos para **Mapa**, **Ligar** e **WhatsApp**.",
         "Ao sair para entregar, toque em **Em rota**.",
-        "Na porta, confira o ano de validade dos galões. Se o vazio que o cliente devolveu é de um ano diferente do cheio que você deixou, registre em **Vasilhames**, informando o ano entregue e o ano recebido.",
+        "Na porta, confira o ano de validade dos galões. Se o vazio que o cliente devolveu é de um ano diferente do cheio que você deixou, toque em **Vasilhame de outro ano** e marque o ano do cheio que você entregou, o ano do vazio que recebeu e quantos foram.",
         "Toque em **Entregue**. Se o pagamento estava em aberto, marque **Como o cliente pagou?** e toque em **Confirmar recebimento**: o valor entra no caixa do dia. Não recebeu? Toque em **Concluir sem receber**.",
         "Não conseguiu entregar? Toque em **Não entregue**, escolha o motivo e para quando fica.",
-        "Na aba **Ganhos** você acompanha as entregas concluídas, a comissão e o tempo médio."
+        "Se a distribuidora paga comissão, a aba **Ganhos** mostra as entregas concluídas, quanto você ganhou e o tempo médio."
       ],
+      "images": {
+        "2": "/ajuda/app-do-entregador/2.jpg",
+        "3": "/ajuda/app-do-entregador/3.jpg",
+        "5": "/ajuda/app-do-entregador/5.jpg",
+        "6": "/ajuda/app-do-entregador/6.jpg",
+        "7": "/ajuda/app-do-entregador/7.jpg"
+      },
       "faq": [
         {
           "question": "Não aparece nenhuma entrega para mim.",
@@ -270,7 +329,11 @@
           "answer": "O administrador precisa ligar **Receber pagamento na entrega** no seu usuário."
         }
       ],
-      "related": ["entregas-do-dia", "vasilhames", "usuarios-e-permissoes"]
+      "related": [
+        "entregas-do-dia",
+        "vasilhames",
+        "usuarios-e-permissoes"
+      ]
     },
     {
       "slug": "vasilhames",
@@ -287,6 +350,9 @@
         "Para lançar uma pendência à mão, clique em **Nova pendência**.",
         "O quadro **Vasilhames em estoque** mostra quantos cheios, vazios e o total de cada vasilhame."
       ],
+      "images": {
+        "3": "/ajuda/vasilhames/3.jpg"
+      },
       "faq": [
         {
           "question": "O estoque de vasilhames ficou negativo.",
@@ -301,7 +367,10 @@
           "answer": "Na lista de clientes, na coluna Galões, e na ficha de cada cliente."
         }
       ],
-      "related": ["app-do-entregador", "cadastrar-produtos"]
+      "related": [
+        "app-do-entregador",
+        "cadastrar-produtos"
+      ]
     },
     {
       "slug": "abrir-e-fechar-caixa",
@@ -318,6 +387,10 @@
         "Se quiser, use **Conferir outras formas** para bater também o Pix e os cartões.",
         "Em **Fechamentos do mês** e no **Histórico do dinheiro** ficam todos os dias."
       ],
+      "images": {
+        "2": "/ajuda/abrir-e-fechar-caixa/2.jpg",
+        "4": "/ajuda/abrir-e-fechar-caixa/4.jpg"
+      },
       "faq": [
         {
           "question": "Esqueci de fechar o caixa ontem.",
@@ -336,7 +409,10 @@
           "answer": "Não. Abrir e fechar o caixa é só para administrador e membro. O que o entregador recebe na rua entra no caixa do dia."
         }
       ],
-      "related": ["fiado", "registrar-venda"]
+      "related": [
+        "fiado",
+        "registrar-venda"
+      ]
     },
     {
       "slug": "whatsapp-pedidos",
@@ -353,6 +429,9 @@
         "O sistema não reconheceu o pedido? Use **Lançar pedido** para abrir um pedido em branco naquela conversa.",
         "Quer que o atendimento seja automático? Em **Automações**, ligue **Usar IA no WhatsApp**. O bot fecha o pedido com o cliente, pergunta o ano dos galões e chama você quando precisar."
       ],
+      "images": {
+        "1": "/ajuda/whatsapp-pedidos/1.jpg"
+      },
       "faq": [
         {
           "question": "O que muda no WhatsApp do celular depois de conectar?",
@@ -371,7 +450,426 @@
           "answer": "Não. Se alguém da distribuidora respondeu, pelo painel ou pelo celular, o bot fica calado naquela conversa por 4 horas."
         }
       ],
-      "related": ["entregas-do-dia", "cadastrar-produtos"]
+      "related": [
+        "entregas-do-dia",
+        "cadastrar-produtos"
+      ]
+    },
+    {
+      "slug": "cadastrar-clientes",
+      "category": "clientes",
+      "title": "Como cadastrar clientes e ver o histórico",
+      "description": "Como cadastrar clientes no H2O Gestão, importar uma lista pronta e acompanhar o histórico de compras, o fiado e a previsão da próxima compra.",
+      "summary": "Com o cliente cadastrado, cada venda fica na ficha dele: o que comprou, quanto deve e quando deve voltar a comprar.",
+      "where": "Web: menu Clientes > Lista de clientes. App: Mais > Clientes.",
+      "steps": [
+        "Abra **Clientes** e clique em **Novo cliente**.",
+        "Preencha o **Nome** e o **Telefone**. O telefone é o que liga o cliente às conversas do WhatsApp.",
+        "Digite o **CEP** e o **Endereço** vem preenchido (dá para ajustar ou incluir um ponto de referência). Complete com o **Número** e, se precisar, o **Complemento**.",
+        "A localização no mapa também vem pelo CEP; se não cair na porta certa, clique em **Ajustar**. Se quiser, escreva uma **Observação** (ex.: portão azul), que aparece para quem entrega e para quem registra a venda.",
+        "Salve. Para ver tudo sobre o cliente, clique no nome dele na lista: a ficha mostra o total comprado, o ticket médio, o histórico de pedidos e o que está em aberto.",
+        "Já tem os clientes numa planilha? Use **Importar clientes** e mande o arquivo, sem precisar digitar um por um."
+      ],
+      "faq": [
+        {
+          "question": "Preciso cadastrar o cliente para vender?",
+          "answer": "Na venda pelo computador, sim. Dá para cadastrar na hora, pelo botão **Novo cliente** dentro da própria venda."
+        },
+        {
+          "question": "O que é a previsão de próxima compra?",
+          "answer": "O sistema olha o intervalo entre as compras do cliente e avisa quando ele deveria voltar. Quem passou muito do normal aparece em Relatórios, em **Clientes que pararam de comprar**."
+        },
+        {
+          "question": "Dá para separar clientes por tipo (empresa, condomínio...)?",
+          "answer": "Dá. Use uma **Tag** no cadastro e depois filtre a lista por ela."
+        },
+        {
+          "question": "Preciso do CPF ou CNPJ?",
+          "answer": "Só se for emitir nota fiscal para o cliente. Para vender e entregar, não."
+        }
+      ],
+      "related": [
+        "registrar-venda",
+        "fidelidade",
+        "fiado"
+      ],
+      "images": {
+        "1": "/ajuda/cadastrar-clientes/1.jpg",
+        "3": "/ajuda/cadastrar-clientes/2.jpg",
+        "5": "/ajuda/cadastrar-clientes/5.jpg"
+      }
+    },
+    {
+      "slug": "frente-de-caixa",
+      "category": "vendas",
+      "title": "Frente de caixa: venda rápida no balcão",
+      "description": "Como usar a frente de caixa do H2O Gestão para vender no balcão com poucos cliques e pelos atalhos do teclado.",
+      "summary": "A tela feita para o balcão: busca o produto, monta o cupom e finaliza, tudo pelo teclado se você quiser.",
+      "where": "Web: menu Frente de caixa.",
+      "steps": [
+        "Abra **Frente de caixa**. No topo aparece a situação do caixa do dia; se estiver fechado, abra o caixa antes de começar a vender.",
+        "Busque o produto pelo nome ou pelo código e clique nele (ou aperte **Enter**). Ele entra no **Cupom**.",
+        "Ajuste a **Qtd** e, se teve troca de galão, os **Vasilhames recebidos**.",
+        "Se quiser, escolha o cliente em **Selecione um cliente**. Sem cliente, a venda sai como Consumidor final. Para entregar, o cliente é obrigatório, porque o endereço vem do cadastro.",
+        "Escolha a forma de **Pagamento**. Em dinheiro, o sistema mostra o **Troco**.",
+        "Vai entregar? Ligue **Para entregar** e escolha o **Entregador**, ou deixe para atribuir depois.",
+        "Clique em **Finalizar venda**."
+      ],
+      "notes": {
+        "title": "Atalhos do teclado",
+        "items": [
+          "**F2:** buscar produto.",
+          "**Enter:** adicionar o item buscado.",
+          "**F4:** finalizar a venda.",
+          "**Esc:** cancelar.",
+          "**Alt + 1, 2, 3...:** escolher a forma de pagamento."
+        ]
+      },
+      "faq": [
+        {
+          "question": "Qual a diferença para a tela Vendas?",
+          "answer": "A Frente de caixa é para atender rápido, um cliente atrás do outro. A **Nova venda**, em Vendas, tem todos os campos, como data da venda e observações."
+        },
+        {
+          "question": "Dá para dar desconto?",
+          "answer": "Dá. No fim do cupom, clique em **Adicionar desconto** e escolha em reais ou em porcentagem."
+        },
+        {
+          "question": "Errei um item no cupom.",
+          "answer": "Antes de finalizar, é só remover o item ou mudar a quantidade. Depois de finalizada, edite ou remova a venda em **Vendas**."
+        }
+      ],
+      "related": [
+        "registrar-venda",
+        "abrir-e-fechar-caixa",
+        "editar-cancelar-venda"
+      ],
+      "images": {
+        "3": "/ajuda/frente-de-caixa/3.jpg"
+      }
+    },
+    {
+      "slug": "editar-cancelar-venda",
+      "category": "vendas",
+      "title": "Como editar ou cancelar uma venda",
+      "description": "Como corrigir uma venda lançada errado no H2O Gestão ou remover uma venda, e o que acontece com o estoque e o caixa.",
+      "summary": "Venda lançada errada se corrige pelo menu da própria venda. Remover desfaz tudo o que ela tinha feito.",
+      "where": "Web: menu Vendas, nos três pontinhos da venda.",
+      "steps": [
+        "Abra **Vendas** e encontre a venda. Dá para filtrar por data, cliente, status e entregador.",
+        "Clique nos três pontinhos no fim da linha.",
+        "Para corrigir produto, quantidade, cliente, data ou pagamento, clique em **Editar**, ajuste e salve.",
+        "Para receber uma venda em aberto, use **Registrar pagamento**. Para ver o que já foi pago, **Ver recebimentos**.",
+        "Para cancelar de vez, clique em **Remover** e confirme. Os produtos voltam para o estoque, os recebimentos saem do caixa e a entrega é apagada.",
+        "No mesmo menu você também pode **Imprimir** a venda ou **Emitir nota**."
+      ],
+      "faq": [
+        {
+          "question": "O sistema não deixa remover a venda.",
+          "answer": "Acontece quando o dinheiro dela já entrou num caixa fechado ou num mês fechado: apagar mudaria uma conta já conferida. Reabra o mês ou o fechamento daquele dia, ou peça ao administrador."
+        },
+        {
+          "question": "Removi uma venda sem querer.",
+          "answer": "Não dá para desfazer a remoção. Lance a venda de novo, usando **Alterar a data da venda** se ela for de outro dia."
+        },
+        {
+          "question": "A venda tem entrega. Consigo editar?",
+          "answer": "Consegue editar a venda. O andamento da entrega (entregador, status) se muda na tela **Entregas**."
+        }
+      ],
+      "related": [
+        "registrar-venda",
+        "fiado",
+        "abrir-e-fechar-caixa"
+      ],
+      "images": {
+        "2": "/ajuda/editar-cancelar-venda/2.jpg"
+      }
+    },
+    {
+      "slug": "vales",
+      "category": "vendas",
+      "title": "Vale água e vale gás",
+      "description": "Como vender vales de água e gás no H2O Gestão, receber vendas pagas com vale e acompanhar quantos vales estão na rua.",
+      "summary": "Vale é galão ou botijão pago antes. Você vende o talão, e o cliente usa cada vale para pagar uma unidade depois.",
+      "where": "Web: menu Vendas > Vales.",
+      "steps": [
+        "Primeiro, ligue os vales: em **Configurações**, ative **Trabalhar com vale água e vale gás** (só administrador).",
+        "Abra **Vales** e clique em **Vender vales**.",
+        "Escolha o tipo (água ou gás), a **Quantidade**, o **Preço de cada (R$)** e a **Forma de pagamento**. Na **Observação** dá para anotar quem comprou ou a faixa do talão.",
+        "Quando o cliente pagar uma venda com vale, escolha **Vale (água ou gás)** no pagamento e informe **Quantos vales** ele entregou. Cada vale paga 1 galão ou botijão.",
+        "A tela de Vales mostra quantos estão na rua e o **Histórico** de vendas e usos de cada mês."
+      ],
+      "faq": [
+        {
+          "question": "O dinheiro do vale entra no caixa quando?",
+          "answer": "Quando você vende o vale. Na hora em que o cliente usa o vale, a venda fica paga sem entrar dinheiro de novo."
+        },
+        {
+          "question": "Vendi vales errado.",
+          "answer": "No **Histórico**, use **Estornar venda de vales** na linha da venda."
+        },
+        {
+          "question": "O cliente entregou vale e pagou a diferença em dinheiro.",
+          "answer": "Dá. Informe os vales e escolha a forma em que ele pagou o resto."
+        }
+      ],
+      "related": [
+        "registrar-venda",
+        "abrir-e-fechar-caixa"
+      ],
+      "images": {
+        "3": "/ajuda/vales/3.jpg"
+      }
+    },
+    {
+      "slug": "entregadores-e-comissao",
+      "category": "entregas",
+      "title": "Entregadores, comissão e metas",
+      "description": "Como configurar a comissão dos entregadores no H2O Gestão, definir metas com bônus e acompanhar quanto cada um entregou.",
+      "summary": "O sistema calcula a comissão de cada entregador pelas entregas que ele concluiu, com meta e bônus se você quiser.",
+      "where": "Web: Configurações > Entregadores, e menu Entregas > Entregadores (só administrador).",
+      "steps": [
+        "Abra **Configurações** e vá na aba **Entregadores**.",
+        "Em **Tipo de comissão**, escolha: **Percentual sobre a entrega**, **Valor fixo por entrega** ou **Valor por galão entregue**. Preencha o valor.",
+        "Se quiser premiar quem entrega mais, clique em **Definir meta**, em **Meta e bônus**: a partir de tantos galões no mês, um bônus.",
+        "Salve. A comissão passa a valer para as entregas concluídas.",
+        "Para acompanhar, abra **Entregas > Entregadores** e escolha o período. A tabela mostra, por entregador, as entregas, o total entregue, os vasilhames recolhidos, o tempo médio, a meta do mês e a comissão.",
+        "Um entregador tem meta diferente dos outros? Clique em **Meta do entregador** na linha dele e defina uma meta só para ele."
+      ],
+      "faq": [
+        {
+          "question": "Venda de balcão entra na comissão?",
+          "answer": "Não. Só entram as entregas concluídas no nome do entregador."
+        },
+        {
+          "question": "O entregador consegue ver quanto ganhou?",
+          "answer": "Consegue. Com a comissão configurada, aparece a aba **Ganhos** no app dele."
+        },
+        {
+          "question": "Onde cadastro um entregador novo?",
+          "answer": "Em **Usuários**, criando o acesso com a permissão Entregador. Ele passa a aparecer na lista de entregadores."
+        }
+      ],
+      "related": [
+        "usuarios-e-permissoes",
+        "app-do-entregador",
+        "entregas-do-dia"
+      ],
+      "images": {
+        "2": "/ajuda/entregadores-e-comissao/2.jpg",
+        "5": "/ajuda/entregadores-e-comissao/5.jpg"
+      }
+    },
+    {
+      "slug": "fidelidade",
+      "category": "clientes",
+      "title": "Cartão fidelidade: compre tantos, ganhe um",
+      "description": "Como ligar o programa de fidelidade do H2O Gestão, como os carimbos funcionam e como dar o galão grátis.",
+      "summary": "Cada galão pago vira um carimbo no cartão do cliente. Completou, o próximo sai de graça.",
+      "where": "Web: Configurações > Fidelidade, e menu Clientes > Fidelidade.",
+      "steps": [
+        "Abra **Configurações**, aba **Fidelidade**, e ligue **Ativar programa de fidelidade**.",
+        "Em **Galões para ganhar 1 grátis**, defina quantos galões o cliente precisa comprar (ex.: 10). Se quiser, ligue **Carimbar também os galões de outros tamanhos**.",
+        "A partir daí, cada galão de água pago numa venda carimba o cartão do cliente sozinho.",
+        "Quando o cliente completa o cartão, a venda avisa e mostra o **Galão do brinde**. É só confirmar para o galão sair de graça.",
+        "Em **Clientes > Fidelidade** você vê quem participa, o cartão atual de cada um, os brindes ganhos e quem tem brinde para resgatar. Dá para avisar o cliente pelo botão **Enviar WhatsApp**.",
+        "Precisa corrigir? Use **Ajustar carimbos** para adicionar ou remover carimbos, com o motivo."
+      ],
+      "faq": [
+        {
+          "question": "Quais galões contam?",
+          "answer": "Contam só os galões de água pagos. O galão grátis também não gera carimbo novo."
+        },
+        {
+          "question": "Removi uma venda. E os carimbos dela?",
+          "answer": "Saem do cartão junto com a venda."
+        },
+        {
+          "question": "Revenda de gás tem fidelidade?",
+          "answer": "Não. O programa carimba galão de água, então só aparece para distribuidora de água."
+        }
+      ],
+      "related": [
+        "cadastrar-clientes",
+        "registrar-venda"
+      ],
+      "images": {
+        "2": "/ajuda/fidelidade/1.jpg"
+      }
+    },
+    {
+      "slug": "compras-e-fornecedores",
+      "category": "estoque",
+      "title": "Compras: dar entrada no estoque e atualizar o custo",
+      "description": "Como lançar uma compra do fornecedor no H2O Gestão, dar entrada no estoque, registrar os vazios entregues e manter o custo dos produtos certo.",
+      "summary": "Lançar a compra é o que coloca os produtos no estoque e mantém o custo, e o lucro, corretos.",
+      "where": "Web: menu Compras e Fornecedores. App: Mais > Compras.",
+      "steps": [
+        "Se o fornecedor ainda não está cadastrado, abra **Fornecedores** e cadastre. Com o **CNPJ**, a razão social, o telefone e o endereço vêm sozinhos.",
+        "Abra **Compras** e crie uma compra nova. Escolha o **Fornecedor** e, se tiver, o **Número da nota**.",
+        "Clique em **Adicionar produto** e informe a **Qtd** e o **Custo un.** de cada item. Some o **Frete** e o **Desconto**, se tiver.",
+        "Na troca de vasilhames com o fornecedor, informe os **Vazios entregues**: eles saem do seu estoque de vazios.",
+        "Deixe marcado **Atualizar o custo no cadastro do produto** para o lucro das próximas vendas usar o custo novo.",
+        "Escolha o **Status**: **Pendente** enquanto a carga não chegou, **Recebido** quando chegou. Os itens só entram no estoque quando a compra está recebida.",
+        "Pagou com boleto? Registre os **Boletos do fornecedor** com vencimento e valor."
+      ],
+      "faq": [
+        {
+          "question": "Lancei a compra mas o estoque não mudou.",
+          "answer": "Confira o status. Compra **Pendente** não mexe no estoque; marque como **Recebido** quando a carga chegar."
+        },
+        {
+          "question": "Excluí uma compra recebida. O que acontece?",
+          "answer": "Os itens dela saem do estoque, como se a carga não tivesse chegado."
+        },
+        {
+          "question": "Por que o custo é importante?",
+          "answer": "O lucro de cada venda é o preço menos o custo do produto. Custo desatualizado mostra lucro errado nos relatórios."
+        }
+      ],
+      "related": [
+        "cadastrar-produtos",
+        "vasilhames",
+        "relatorios"
+      ],
+      "images": {
+        "6": "/ajuda/compras-e-fornecedores/2.jpg"
+      }
+    },
+    {
+      "slug": "despesas-e-saidas",
+      "category": "financeiro",
+      "title": "Despesas e saídas de caixa",
+      "description": "Como lançar despesas no H2O Gestão (contas fixas, parceladas e recorrentes) e a diferença para as saídas de caixa.",
+      "summary": "Despesa é custo do negócio (luz, combustível, salário). Saída é dinheiro que alguém tirou da gaveta.",
+      "where": "Web: menus Despesas e Saídas. App: Mais > Despesas.",
+      "steps": [
+        "Para uma conta do negócio, abra **Despesas** e crie uma nova. Preencha **Nome**, **Valor**, **Data da despesa** e, se quiser, a **Categoria**.",
+        "Já pagou? Marque **Paguei** e escolha a **Forma de pagamento**. Ainda vai pagar? Deixe pendente com o **Vencimento**.",
+        "Pagou com o dinheiro da gaveta? Deixe marcado **O dinheiro saiu do caixa**, para o fechamento bater. Se pagou com dinheiro de fora, desmarque.",
+        "Conta que se repete (aluguel, internet)? Ligue **Recorrente** e escolha a **Frequência**. Compra parcelada? Informe as **Parcelas**.",
+        "Para dinheiro tirado da gaveta que não é despesa (retirada do dono, troco levado ao banco), use **Saídas**: informe **Nome**, **Valor** e o **Responsável**.",
+        "As despesas entram no lucro dos relatórios. Despesas pagas em dinheiro e saídas descontam do caixa do dia."
+      ],
+      "faq": [
+        {
+          "question": "Qual a diferença entre despesa e saída?",
+          "answer": "Despesa é custo do negócio e diminui o lucro. Saída só tira dinheiro da gaveta (uma retirada, por exemplo) e não é custo, mas precisa ser lançada para o caixa bater."
+        },
+        {
+          "question": "Mudei o valor de uma despesa recorrente.",
+          "answer": "Ao editar, escolha **Aplicar a esta e às próximas** para o valor novo valer daqui para frente."
+        },
+        {
+          "question": "Onde vejo quanto gastei no mês?",
+          "answer": "Em **Despesas**, filtrando o período, e em **Relatórios > Financeiro**, no resultado do período."
+        }
+      ],
+      "related": [
+        "abrir-e-fechar-caixa",
+        "relatorios"
+      ],
+      "images": {
+        "1": "/ajuda/despesas-e-saidas/1.jpg",
+        "5": "/ajuda/despesas-e-saidas/5.jpg"
+      }
+    },
+    {
+      "slug": "relatorios",
+      "category": "financeiro",
+      "title": "Relatórios e a Gota IA",
+      "description": "O que cada relatório do H2O Gestão mostra (lucro, fiado, estoque, clientes parados, entregas) e como perguntar à Gota IA.",
+      "summary": "Os relatórios respondem quanto você lucrou, quem deve, o que tem no estoque e quem parou de comprar. A Gota responde em texto.",
+      "where": "Web: menu Relatórios (só administrador). Gota IA: ícone de estrelinha no topo da tela.",
+      "steps": [
+        "Abra **Relatórios** e escolha o período: **Hoje**, **Últimos 7 dias**, **Últimos 30 dias**, **Mês atual** ou **Personalizado**.",
+        "Aba **Financeiro**: o **Resultado do período** (vendas, custos, despesas e lucro), o **Lucro por produto** e os **Cheques a compensar**.",
+        "Aba **Clientes**: **Clientes que pararam de comprar** e **Fiado a receber**, com o botão **Cobrar no WhatsApp**.",
+        "Aba **Estoque**: **Posição de estoque**, valorizada pelo custo, e **Vasilhames na rua**, com quem está segurando galão há muito tempo.",
+        "Aba **Operação**: o **Mapa de calor das vendas** (dias e horários de mais movimento) e a **Conferência de caixa**.",
+        "Quer exportar? Use **Exportar para Excel** no relatório.",
+        "Prefere perguntar? Clique na estrelinha do topo e escreva para a **Gota IA**, por exemplo: \"Quem eu devo cobrar primeiro esta semana?\" ou \"Qual foi minha maior despesa este mês?\"."
+      ],
+      "faq": [
+        {
+          "question": "O lucro está estranho.",
+          "answer": "Quase sempre é custo do produto em branco ou desatualizado. O relatório avisa quando falta o custo unitário; preencha no cadastro do produto ou lance as compras."
+        },
+        {
+          "question": "Quantas perguntas posso fazer à Gota?",
+          "answer": "Cada plano tem uma quantidade grátis por mês. Acabou, dá para comprar créditos por Pix na própria Gota."
+        },
+        {
+          "question": "Membro e entregador veem os relatórios?",
+          "answer": "Não. Relatórios são só para administrador."
+        }
+      ],
+      "related": [
+        "despesas-e-saidas",
+        "fiado",
+        "compras-e-fornecedores"
+      ],
+      "images": {
+        "3": "/ajuda/relatorios/3.jpg",
+        "4": "/ajuda/relatorios/4.jpg"
+      }
+    },
+    {
+      "slug": "imprimir-comprovante",
+      "category": "primeiros-passos",
+      "title": "Como configurar a impressão do comprovante",
+      "description": "Como imprimir o comprovante das vendas na impressora térmica pelo H2O Gestão, fazer sair sozinho nas vendas para entregar e imprimir sem a janela de impressão.",
+      "summary": "O comprovante sai na impressora térmica do balcão. Dá para imprimir com um clique ou deixar sair sozinho, direto, sem a janela de impressão.",
+      "where": "Web: Configurações > aba Vendas e pagamento > Impressão do comprovante. A impressão é feita pelo computador, no Google Chrome.",
+      "steps": [
+        "Instale a impressora térmica no computador do balcão com o programa do fabricante e confira se a página de teste sai.",
+        "Para imprimir uma venda: na **Frente de caixa**, depois de finalizar, clique em **Imprimir comprovante**. Em **Vendas**, use os três pontinhos da venda e **Imprimir**. Em **Entregas**, o ícone de impressora no cartão do pedido.",
+        "Na primeira vez, na janela de impressão do Chrome, escolha a impressora térmica em **Destino**. O Chrome passa a usar sempre a última impressora escolhida ali.",
+        "Quer que o comprovante saia sozinho? Abra **Configurações**, aba **Vendas e pagamento**, e ligue **Imprimir sozinho o comprovante das vendas para entregar**. Muda na hora, sem precisar salvar, e vale só para este computador.",
+        "Para o comprovante sair direto, sem a janela de impressão: clique com o botão direito no atalho do Google Chrome na área de trabalho e depois em **Propriedades**.",
+        "No campo **Destino**, depois das aspas, adicione um espaço e **--kiosk-printing**. Clique em **OK**.",
+        "Feche todas as janelas do Chrome e abra o painel sempre por esse atalho. Pronto: o comprovante sai direto na térmica."
+      ],
+      "notes": {
+        "title": "O que imprime sozinho",
+        "items": [
+          "**Venda para entregar:** feita no painel, na frente de caixa ou pelo WhatsApp, imprime assim que é salva, para ir junto com o entregador.",
+          "**Pedido da loja online ou do atendimento automático do WhatsApp:** imprime em até 30 segundos, desde que o painel esteja aberto neste computador.",
+          "**Venda de balcão:** não sai sozinha; use o botão **Imprimir**.",
+          "**Precisa de uma via em folha A4?** Em **Vendas**, nos três pontinhos, use **Imprimir A4 detalhado**."
+        ]
+      },
+      "faq": [
+        {
+          "question": "Fiz o atalho, mas a janela de impressão continua aparecendo.",
+          "answer": "O Chrome não foi aberto por esse atalho. Feche todas as janelas do Chrome (inclusive o ícone perto do relógio, se ele estiver lá) e abra de novo pelo atalho onde você colocou o --kiosk-printing."
+        },
+        {
+          "question": "O comprovante saiu na impressora errada.",
+          "answer": "O Chrome usa a última impressora escolhida na janela dele, não a padrão do Windows. Abra o Chrome sem o atalho, imprima um comprovante escolhendo a térmica em **Destino** e volte a usar o atalho."
+        },
+        {
+          "question": "O pedido da loja não imprimiu sozinho.",
+          "answer": "Confira duas coisas neste computador: o painel precisa estar aberto e a opção **Imprimir sozinho** precisa estar ligada nele. A opção vale por computador, não para a distribuidora toda."
+        },
+        {
+          "question": "Minha impressora é de 80 mm. Funciona?",
+          "answer": "Funciona. O comprovante tem a largura da bobina de 58 mm e, na de 80 mm, sai centralizado."
+        },
+        {
+          "question": "Dá para imprimir pelo celular?",
+          "answer": "Não. A impressão é feita pelo computador do balcão, onde fica a impressora térmica."
+        }
+      ],
+      "related": [
+        "frente-de-caixa",
+        "entregas-do-dia",
+        "registrar-venda"
+      ],
+      "images": {
+        "4": "/ajuda/imprimir-comprovante/4.jpg"
+      }
     }
   ]
 }

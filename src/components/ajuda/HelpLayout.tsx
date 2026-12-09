@@ -10,6 +10,8 @@ interface HelpLayoutProps {
   /** Para onde volta o link do cabeçalho. */
   backTo: string;
   backLabel: string;
+  /** Centraliza o convite do suporte (a página de lista é centralizada). */
+  centered?: boolean;
   children: ReactNode;
 }
 
@@ -18,7 +20,7 @@ interface HelpLayoutProps {
  * não é para testar o sistema: quem lê aqui quase sempre já é cliente, então o
  * que serve é o caminho para o suporte quando o artigo não resolveu.
  */
-const HelpLayout = ({ backTo, backLabel, children }: HelpLayoutProps) => (
+const HelpLayout = ({ backTo, backLabel, centered = false, children }: HelpLayoutProps) => (
   <div className="min-h-screen bg-background flex flex-col">
     <header className="border-b border-border/50">
       <div className="container mx-auto px-4 h-16 md:h-20 flex items-center justify-between gap-4">
@@ -39,7 +41,7 @@ const HelpLayout = ({ backTo, backLabel, children }: HelpLayoutProps) => (
       {children}
 
       <section className="container mx-auto px-4 mt-16">
-        <div className="max-w-3xl rounded-2xl border border-border bg-accent/30 p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-5">
+        <div className={`max-w-3xl ${centered ? "mx-auto" : ""} rounded-2xl border border-border bg-accent/30 p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-5`}>
           <div className="flex-1">
             <h2 className="text-xl font-heading font-semibold text-foreground mb-1">
               Não achou o que procurava?
