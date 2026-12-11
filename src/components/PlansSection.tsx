@@ -6,6 +6,7 @@ import {
   Globe,
   LifeBuoy,
   MessageCircle,
+  PhoneCall,
   Smartphone,
   Sparkles,
   Store,
@@ -59,12 +60,18 @@ const operacaoFeatures = [
   "Emissão de nota fiscal",
 ];
 
+// Bina no computador: o cliente aparece na tela quando o telefone toca.
+const BINA_FEATURE = "Bina: veja quem está ligando na tela";
+
 // Expansão (26/11/2026): o Operação com mais folga de volume e de equipe.
 const operacao2Features = [
   "Tudo do plano Operação",
   "Até 8 usuários (R$ 19/mês por usuário extra)",
   "Até 3.000 pedidos por mês",
   "Gota IA: 15 perguntas por mês",
+  // Bina (11/12/2026): do Expansão para cima. O Gestão lista de novo porque
+  // ele herda do Operação, não do Expansão.
+  BINA_FEATURE,
 ];
 
 const gestaoFeatures = [
@@ -72,6 +79,7 @@ const gestaoFeatures = [
   "Usuários ilimitados",
   "Pedidos ilimitados",
   "Domínio próprio para a loja online",
+  BINA_FEATURE,
   "Gota IA: 40 perguntas por mês",
   "Entregadores ilimitados no aplicativo",
   "Até 100 notas fiscais por mês",
@@ -98,6 +106,7 @@ const featureIcons: Record<string, typeof Check> = {
   "Entregadores ilimitados no aplicativo": Truck,
   "Integração com Mercado Pago": CreditCard,
   "Domínio próprio para a loja online": Globe,
+  [BINA_FEATURE]: PhoneCall,
   "Onboarding assistido": LifeBuoy,
   "Importação dos seus dados": Upload,
   "Gota IA: 5 perguntas por mês": Sparkles,
@@ -134,7 +143,7 @@ const plans = [
   {
     name: "Expansão",
     slug: "operacao2",
-    description: "Tudo do Operação para quem vende mais e tem equipe maior",
+    description: "Tudo do Operação com bina e mais folga para quem vende mais",
     monthlyPrice: 129,
     priceNote: null,
     badge: null,

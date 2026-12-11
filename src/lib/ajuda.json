@@ -870,6 +870,64 @@
       "images": {
         "4": "/ajuda/imprimir-comprovante/4.jpg"
       }
+    },
+    {
+      "slug": "bina",
+      "category": "vendas",
+      "title": "Como conectar a bina e ver quem está ligando",
+      "description": "Como ligar a bina do telefone no H2O Gestão para ver na tela quem está ligando, com endereço, último pedido e vasilhames pendentes, e abrir a venda com um clique.",
+      "summary": "Com a bina ligada no computador, quando o telefone toca o painel mostra quem está ligando, o endereço, o último pedido e os vasilhames pendentes. Um clique abre a venda com o cliente já escolhido.",
+      "where": "Web: menu com o seu nome (canto de cima) > Configurações > aba Vendas e pagamento > Bina. Só no computador, no Google Chrome ou no Microsoft Edge. Planos Expansão e Gestão.",
+      "steps": [
+        "Ligue a bina na USB do computador onde vocês atendem o telefone. Se a bina usa outro programa (o do fabricante ou o de outro sistema), feche esse programa: só um programa por vez consegue ler a bina.",
+        "Abra o painel no **Google Chrome** ou no **Microsoft Edge** e entre com um usuário **administrador**.",
+        "Clique no menu com o seu nome, no canto de cima, e depois em **Configurações**. Abra a aba **Vendas e pagamento** e desça até **Bina**.",
+        "Clique em **Conectar bina**. O navegador abre uma janela com as portas do computador: escolha a da bina (aparece como **COM3**, **USB Serial** ou parecido) e clique em **Conectar**.",
+        "A situação muda para **Conectada**. Para testar, ligue de outro telefone para a linha da bina: o aviso da ligação aparece no canto da tela.",
+        "Pronto. A conexão vale para este computador e fica guardada: das próximas vezes, o painel reconecta sozinho ao abrir, para o administrador e para a atendente."
+      ],
+      "notes": {
+        "title": "Como funciona o aviso da ligação",
+        "items": [
+          "**Cliente cadastrado:** aparece o nome, o endereço, o último pedido (quando foi, o que levou e o valor) e os vasilhames pendentes. **Iniciar venda** abre a frente de caixa com o cliente já escolhido; **Ver cliente** abre a ficha.",
+          "**Número sem cadastro:** **Cadastrar cliente** abre o cadastro com o telefone preenchido e, ao salvar, já abre a venda. Também dá para fazer **Venda sem cadastro**.",
+          "**Mais de um cliente com o mesmo telefone:** o aviso mostra até três para você escolher o certo.",
+          "**Número privado:** o aviso avisa que alguém ligou, sem cliente.",
+          "**O aviso aparece em qualquer tela do painel** e fica aberto até alguém fechar. Uma ligação nova substitui a anterior.",
+          "**Quem vê:** administrador e atendente. O entregador não recebe o aviso."
+        ]
+      },
+      "faq": [
+        {
+          "question": "Quais binas funcionam?",
+          "answer": "Conferimos com a **Toptron LT2**. Outra bina que liga no computador pela USB ou pela porta serial pode funcionar: fale com o suporte para testarmos a sua."
+        },
+        {
+          "question": "Apareceu \"A porta da bina está em uso\".",
+          "answer": "Outro programa está usando a bina, ou o painel está aberto em outra aba. Feche o programa da bina e as outras abas do painel e clique em **Conectar de novo**."
+        },
+        {
+          "question": "Abri o painel em duas abas. O aviso aparece nas duas?",
+          "answer": "Não. Só uma aba consegue ler a bina por vez, e o aviso aparece nela. Deixe o painel aberto em uma aba só no computador da bina."
+        },
+        {
+          "question": "Funciona no celular ou no aplicativo?",
+          "answer": "Não. A bina fica ligada no computador, e o aviso aparece no painel aberto nele, no Chrome ou no Edge."
+        },
+        {
+          "question": "A bina foi desligada da USB. Preciso conectar de novo?",
+          "answer": "Não. Ao ligar de volta, o painel reconecta sozinho. Se a situação continuar **Com problema**, clique em **Conectar de novo** em Configurações."
+        },
+        {
+          "question": "A atendente consegue conectar a bina?",
+          "answer": "Quem conecta é o administrador, uma vez em cada computador. Depois disso, o aviso aparece também para a atendente que usar o painel naquele computador."
+        }
+      ],
+      "related": [
+        "frente-de-caixa",
+        "cadastrar-clientes",
+        "imprimir-comprovante"
+      ]
     }
   ]
 }

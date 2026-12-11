@@ -40,6 +40,11 @@ const faqs = [
       "Sim! A emissão de nota fiscal está disponível no plano Operação, direto pela plataforma. Você emite suas notas sem precisar de outro sistema e mantém sua distribuidora em dia com o fisco.",
   },
   {
+    question: "Funciona com a bina do telefone?",
+    answer:
+      "Sim, nos planos Expansão e Gestão. Com a bina ligada no computador pela USB, quando o telefone toca aparece na tela quem está ligando, com o endereço, o último pedido e os vasilhames pendentes, e um clique já abre a venda. Funciona no Google Chrome ou no Microsoft Edge do computador, sem instalar programa.",
+  },
+  {
     question: "Preciso instalar algum programa?",
     answer:
       "Não. O H2O Gestão funciona 100% online, pelo celular ou computador. Basta acessar com seu login e começar a usar.",
@@ -52,7 +57,7 @@ const faqs = [
   {
     question: "Qual a diferença entre os planos?",
     answer:
-      "O Essencial (R$ 59/mês, até 2 usuários) inclui toda a gestão da distribuidora: vendas, caixa, estoque, clientes, fiado e relatórios, e 5 perguntas por mês ao Gota IA. O Operação (R$ 99/mês, até 5 usuários) inclui tudo do Essencial mais o WhatsApp integrado, a loja online própria, o painel de entregas do dia, a emissão de nota fiscal e 15 perguntas por mês ao Gota. O Expansão (R$ 129/mês, até 8 usuários) é o Operação com mais folga: até 3.000 pedidos por mês. O Gestão (R$ 249/mês, usuários ilimitados) inclui tudo do Operação mais pedidos ilimitados, domínio próprio para a loja, entregadores ilimitados no aplicativo, até 100 notas fiscais por mês, 40 perguntas por mês ao Gota, onboarding assistido, importação dos seus dados e suporte prioritário. Usuários extras custam R$ 19/mês cada no Essencial, no Operação e no Expansão. Os quatro planos têm opção anual com 2 meses grátis, 12 meses pelo preço de 10, e no Operação e no Expansão o anual inclui um domínio .com.br grátis para a loja.",
+      "O Essencial (R$ 59/mês, até 2 usuários) inclui toda a gestão da distribuidora: vendas, caixa, estoque, clientes, fiado e relatórios, e 5 perguntas por mês ao Gota IA. O Operação (R$ 99/mês, até 5 usuários) inclui tudo do Essencial mais o WhatsApp integrado, a loja online própria, o painel de entregas do dia, a emissão de nota fiscal e 15 perguntas por mês ao Gota. O Expansão (R$ 129/mês, até 8 usuários) é o Operação com mais folga, até 3.000 pedidos por mês, e com a bina, que mostra na tela quem está ligando. O Gestão (R$ 249/mês, usuários ilimitados) inclui tudo do Operação mais a bina, pedidos ilimitados, domínio próprio para a loja, entregadores ilimitados no aplicativo, até 100 notas fiscais por mês, 40 perguntas por mês ao Gota, onboarding assistido, importação dos seus dados e suporte prioritário. Usuários extras custam R$ 19/mês cada no Essencial, no Operação e no Expansão. Os quatro planos têm opção anual com 2 meses grátis, 12 meses pelo preço de 10, e no Operação e no Expansão o anual inclui um domínio .com.br grátis para a loja.",
   },
   {
     question: "Meus dados estão seguros?",
