@@ -63,6 +63,10 @@ const operacaoFeatures = [
 // Bina no computador: o cliente aparece na tela quando o telefone toca.
 const BINA_FEATURE = "Bina: veja quem está ligando na tela";
 
+// Segundo número de WhatsApp conectado ao mesmo painel: só no Gestão
+// (feature "whatsapp-multi" na API).
+const WHATSAPP_MULTI_FEATURE = "2 números de WhatsApp no mesmo sistema";
+
 // Expansão (26/11/2026): o Operação com mais folga de volume e de equipe.
 const operacao2Features = [
   "Tudo do plano Operação",
@@ -79,6 +83,7 @@ const gestaoFeatures = [
   "Usuários ilimitados",
   "Pedidos ilimitados",
   "Domínio próprio para a loja online",
+  WHATSAPP_MULTI_FEATURE,
   BINA_FEATURE,
   "Gota IA: 40 perguntas por mês",
   "Entregadores ilimitados no aplicativo",
@@ -99,6 +104,7 @@ const featureIcons: Record<string, typeof Check> = {
   "Até 100 notas fiscais por mês": FileText,
   "WhatsApp da distribuidora dentro do sistema": MessageCircle,
   "Pedido do WhatsApp vira venda sem digitar de novo": MessageCircle,
+  [WHATSAPP_MULTI_FEATURE]: MessageCircle,
   "Loja online própria": Store,
   "Painel de entregas do dia": Truck,
   "Aplicativo Android e iPhone com o resumo do dia": Smartphone,
